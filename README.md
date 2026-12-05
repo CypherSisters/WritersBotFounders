@@ -54,4 +54,11 @@ PuffPAI bot in a container on this Orin? Ports 8423 and 19100-19120 must be free
 - Pictures on an Orin take a minute or two each with FLUX schnell, under a minute with SDXL Turbo.
 - The picture program's first run on a real Orin is the test; `install-pictures.sh` has not run on one yet.
 
+## Authorship
+
+Built by Bethany Ponce ([github.com/runbethany-run](https://github.com/runbethany-run)) and Rachel Tyler.
+
+- **Bethany:** core agents, build pipeline, security pass, tests.
+- **Rachel:** design, testing, theorizing, iteration.
+
 Cypher Sisters. puff puff pass.
